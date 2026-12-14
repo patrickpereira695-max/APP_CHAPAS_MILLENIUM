@@ -1,0 +1,6 @@
+{
+  "name": "CONTROLE DE CHAPAS",
+  "description": "Sistema ERP para controle de cargas, chapas (ajudantes de descarga), custos operacionais e conciliação de planilhas Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
